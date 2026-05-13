@@ -1,0 +1,6 @@
+azure-functions==1.21.3
+azure-data-tables==12.5.0
+openai==1.78.0
+PyMuPDF==1.25.5
+pydantic==2.11.4
+python-dotenv==1.1.0

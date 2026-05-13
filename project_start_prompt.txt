@@ -1,0 +1,16 @@
+You are an expert Principal Software Engineer. We are building a lightweight, serverless Applicant Tracking System (ATS) MVP using a monorepo structure. 
+
+The architecture consists of:
+1. Frontend: A React SPA using Vite and TypeScript.
+2. Backend: A Python serverless API using Azure Functions (v2 programming model).
+3. Core Logic: The backend will accept PDF resume uploads, extract text using `PyMuPDF` (fitz), and pass the text to Azure OpenAI (GPT-4o) to evaluate the candidate against a strict job rubric. 
+4. Validation & Storage: We will use `Pydantic` to enforce a strict JSON response from the LLM, and Azure Table Storage to save the results.
+
+Please scaffold the initial workspace with the following requirements:
+- Create a `frontend` directory initialized with a minimal Vite + React + TypeScript template. Include a simple drag-and-drop file upload UI component.
+- Create a `backend` directory initialized for Azure Functions (Python v2). 
+- In the backend, generate a single HTTP trigger function named `EvaluateCandidate`.
+- In the `EvaluateCandidate` function, set up the basic imports and skeleton for `PyMuPDF`, the `openai` Azure client, and a `Pydantic` model named `CandidateEvaluation` (containing fit_score: int, reasoning: str, status: Literal['proceed', 'reject']).
+- Keep the code extremely clean, modular, and heavily typed. No unnecessary comments. 
+
+What commands should I run to initialize these environments, and please provide the code for the `EvaluateCandidate` function first.

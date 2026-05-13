@@ -1,0 +1,82 @@
+.eval-card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+}
+
+.eval-card.proceed {
+  border-color: var(--success);
+  background: rgba(76, 175, 130, 0.06);
+}
+
+.eval-card.reject {
+  border-color: var(--danger);
+  background: rgba(224, 92, 92, 0.06);
+}
+
+.eval-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.eval-badge {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+}
+
+.proceed .eval-badge {
+  background: rgba(76, 175, 130, 0.2);
+  color: var(--success);
+}
+
+.reject .eval-badge {
+  background: rgba(224, 92, 92, 0.2);
+  color: var(--danger);
+}
+
+.eval-score {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.score-value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.proceed .score-value {
+  color: var(--success);
+}
+
+.reject .score-value {
+  color: var(--danger);
+}
+
+.score-label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.reasoning-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.reasoning-text {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--text-primary);
+}
