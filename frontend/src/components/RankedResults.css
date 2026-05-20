@@ -1,0 +1,95 @@
+.ranked-results {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.ranked-header {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  text-align: center;
+  padding-bottom: 0.25rem;
+}
+
+.ranked-header strong {
+  color: var(--text-primary);
+}
+
+.ranked-card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--border);
+}
+
+.ranked-card.proceed {
+  border-color: var(--success);
+  background: rgba(76, 175, 130, 0.06);
+}
+
+.ranked-card.reject {
+  border-color: var(--danger);
+  background: rgba(224, 92, 92, 0.06);
+}
+
+.ranked-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.ranked-rank {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  min-width: 1.75rem;
+}
+
+.ranked-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  flex: 1;
+  min-width: 0;
+}
+
+.ranked-score {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  margin-left: auto;
+}
+
+.ranked-card.proceed .score-value {
+  color: var(--success);
+}
+
+.ranked-card.reject .score-value {
+  color: var(--danger);
+}
+
+.eval-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.65rem;
+  border-radius: 99px;
+}
+
+.eval-badge.proceed {
+  background: rgba(76, 175, 130, 0.2);
+  color: var(--success);
+}
+
+.eval-badge.reject {
+  background: rgba(224, 92, 92, 0.2);
+  color: var(--danger);
+}
+
+.ranked-reasoning {
+  border-top: 1px solid var(--border);
+  padding-top: 0.875rem;
+}

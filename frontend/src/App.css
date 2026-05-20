@@ -5,8 +5,16 @@
 }
 
 .app-header {
-  padding: 2rem 2rem 1rem;
+  padding: 1.5rem 2rem 0;
   border-bottom: 1px solid var(--border);
+}
+
+.app-header-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
 }
 
 .app-header h1 {
@@ -21,6 +29,38 @@
   margin-top: 0.25rem;
 }
 
+.app-nav {
+  display: flex;
+  gap: 0.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.25rem;
+}
+
+.app-nav-tab {
+  padding: 0.4rem 1.1rem;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  font-family: var(--font);
+}
+
+.app-nav-tab:hover:not(.active) {
+  color: var(--text-primary);
+}
+
+.app-nav-tab.active {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
 .accent {
   color: var(--accent);
 }
@@ -28,7 +68,7 @@
 .app-main {
   flex: 1;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 3rem 1rem;
+  padding: 3rem 2rem;
 }
